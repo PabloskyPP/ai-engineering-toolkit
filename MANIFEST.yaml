@@ -18,47 +18,83 @@ sources:
   - id: headroom
     repository: https://github.com/headroomlabs-ai/headroom
     role: context-optimization
-    status: pending-audit
+    source_commit: b6d4a3a5cbac75f71444a94b66939898039673ec
+    audited_at: "2026-12-17"
+    license: Apache-2.0
+    compatibility: "Claude Code, GitHub Copilot, OpenAI-compatible clients"
+    status: audited-optional
 
   - id: graphify
     repository: https://github.com/Graphify-Labs/graphify
     role: codebase-knowledge-graph
-    status: pending-audit
+    source_commit: 08d047a1e1e3f6fb7369e866bc8e335aeb48feb3
+    audited_at: "2026-12-17"
+    license: Apache-2.0
+    compatibility: "Claude Code, GitHub Copilot CLI, Codex, Gemini CLI"
+    status: audited-optional
 
   - id: ponytail
     repository: https://github.com/DietrichGebert/ponytail
     role: engineering-quality
-    status: pending-audit
+    source_commit: c01848810e995f356b91dfcf5d1d24fa8c5dda67
+    audited_at: "2026-12-17"
+    license: MIT
+    compatibility: "Portable instructions; Claude-only UI and hooks need adaptation"
+    status: audited-selected
 
   - id: ecc
-    repository: https://github.com/affaan-m/everything-claude-code
+    repository: https://github.com/affaan-m/ECC
     role: engineering-toolkit
-    status: pending-audit
+    source_commit: 9e53ecea6400ec3ded1c1dfeaff1a88ed7b50b79
+    audited_at: "2026-12-17"
+    license: MIT
+    compatibility: "Claude Code, Codex, Cursor, OpenCode; components require per-item review"
+    status: audited-selective
 
   - id: unslop
     repository: https://github.com/heydamir/unslop
     role: visual-quality
-    status: pending-audit
+    source_commit: 896748a3220f50b16070b065941d9abba9e9b4f3
+    audited_at: "2026-12-17"
+    license: CC-BY-4.0
+    compatibility: "Claude Code, Codex, Antigravity; Copilot support not declared"
+    status: audited-optional
 
   - id: frontend-design
     repository: https://github.com/anthropics/skills
     role: frontend-design
-    status: pending-audit
+    source_commit: c82f95bc9d46711013adb11f692bcd915f559ce0
+    audited_at: "2026-12-17"
+    license: Apache-2.0
+    compatibility: "Agent Skills hosts; frontend-design subskill needs per-host verification"
+    status: audited-selected
 
   - id: claude-code-setup
     repository: https://claude.com/es/marketplace/plugins/claude-code-setup
     role: environment-diagnostics
-    status: pending-audit
+    source_commit: 03ee161f621d745fa84a4b88e935cebdbf446fd3
+    audited_at: "2026-12-17"
+    license: Apache-2.0
+    compatibility: "Claude Code; read-only recommendations, not a universal adapter"
+    status: audited-reference
 
   - id: superpowers
     repository: https://github.com/obra/superpowers
     role: development-workflow
-    status: pending-audit
+    source_commit: 522986dabe61efd8bee711a6ffe30df679cf6195
+    audited_at: "2026-12-17"
+    license: MIT
+    compatibility: "Claude Code and several Agent Skills hosts; hooks require adaptation"
+    status: audited-reference
 
   - id: matt-pocock-skills
-    repository: hhttps://github.com/mattpocock/skills
+    repository: https://github.com/mattpocock/skills
     role: engineering-skills
-    status: pending-audit
+    source_commit: 61703f8f71d668e40369940cc95e0d758d02e67b
+    audited_at: "2026-12-17"
+    license: MIT
+    compatibility: "Portable AGENTS.md and skills; plugins require per-host review"
+    status: audited-selective
 
 policies:
   copy_upstream_without_review: false
