@@ -16,12 +16,12 @@ platforms:
 
 sources:
   - id: headroom
-    repository: https://github.com/chopratejas/headroom
+    repository: https://github.com/headroomlabs-ai/headroom
     role: context-optimization
     status: pending-audit
 
   - id: graphify
-    repository: https://github.com/graphify
+    repository: https://github.com/Graphify-Labs/graphify
     role: codebase-knowledge-graph
     status: pending-audit
 
@@ -56,7 +56,7 @@ sources:
     status: pending-audit
 
   - id: matt-pocock-skills
-    repository: https://github.com/mattpocock/skills
+    repository: hhttps://github.com/mattpocock/skills
     role: engineering-skills
     status: pending-audit
 
