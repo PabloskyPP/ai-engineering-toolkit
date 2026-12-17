@@ -1,0 +1,74 @@
+
+version: 1
+
+project:
+  name: ai-engineering-toolkit
+  purpose: >
+    A modular, adaptive toolkit for AI coding agents.
+    Optimize engineering quality, context efficiency,
+    and reliable issue implementation.
+  default_mode: adaptive
+
+platforms:
+  - github-copilot
+  - claude-code
+  - claude-web
+
+sources:
+  - id: headroom
+    repository: https://github.com/chopratejas/headroom
+    role: context-optimization
+    status: pending-audit
+
+  - id: graphify
+    repository: https://github.com/graphify
+    role: codebase-knowledge-graph
+    status: pending-audit
+
+  - id: ponytail
+    repository: https://github.com/DietrichGebert/ponytail
+    role: engineering-quality
+    status: pending-audit
+
+  - id: ecc
+    repository: https://github.com/affaan-m/everything-claude-code
+    role: engineering-toolkit
+    status: pending-audit
+
+  - id: unslop
+    repository: https://github.com/heydamir/unslop
+    role: visual-quality
+    status: pending-audit
+
+  - id: frontend-design
+    repository: https://github.com/anthropics/skills
+    role: frontend-design
+    status: pending-audit
+
+  - id: claude-code-setup
+    repository: https://claude.com/es/marketplace/plugins/claude-code-setup
+    role: environment-diagnostics
+    status: pending-audit
+
+  - id: superpowers
+    repository: https://github.com/obra/superpowers
+    role: development-workflow
+    status: pending-audit
+
+  - id: matt-pocock-skills
+    repository: https://github.com/mattpocock/skills
+    role: engineering-skills
+    status: pending-audit
+
+policies:
+  copy_upstream_without_review: false
+  preserve_original_licenses: true
+  load_all_skills_by_default: false
+  prefer_existing_project_tools: true
+  require_relevant_tests: true
+  avoid_duplicate_capabilities: true
+
+activation:
+  strategy: task-based
+  require_relevance: true
+  prefer_minimal_context: true
